@@ -2,6 +2,7 @@
   {
     "tur": "duyuru",
     "tarih": "2026-11-23",
+    "gorsel": "/assets/haber/27 kasım pozkap.jpeg",
     "tr": {
       "baslik": "Proje web sitemiz yayına alındı",
       "metin": "POZKAP'ın tanıtım sitesi yayında. Program, proje süreci ve ekip hakkındaki bilgilere bu siteden ulaşabilirsiniz. Duyurular ve haberler bu bölümde paylaşılacaktır."
@@ -22,6 +23,19 @@
     "en": {
       "baslik": "Project kick-off meeting held",
       "metin": "The project team met online on 20 November 2026. The meeting covered the project's outreach work and the division of tasks for the first period."
+    }
+  },
+  {
+    "tur": "duyuru",
+    "tarih": "2026-12-04",
+    "gorsel": "/assets/haber/27 kasım pozkap.jpeg",
+    "tr": {
+      "baslik": "İlk Proje Değerlendirmeleri Yapıldı!",
+      "metin": "Proje ekibi 27 Kasım 2026 tarihinde çevrim içi olarak bir araya geldi! Toplantıda proje kapsamında gerçekleştirilen hazırlıklar değerlendirildi, çalışma takvimi gözden geçirildi ve sonraki aşamalara ilişkin yol haritası oluşturuldu.\n\n"
+    },
+    "en": {
+      "baslik": "Initial Project Evaluations Were Conducted",
+      "metin": "The project team came together online on November 27, 2026. During the meeting, the preparations carried out within the scope of the project were evaluated, the work schedule was reviewed, and a roadmap for the upcoming stages was established."
     }
   }
 ]
