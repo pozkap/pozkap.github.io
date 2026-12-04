@@ -37,5 +37,18 @@
       "baslik": "Initial Project Evaluations Were Conducted",
       "metin": "The project team came together online on November 27, 2026. During the meeting, the preparations carried out within the scope of the project were evaluated, the work schedule was reviewed, and a roadmap for the upcoming stages was established."
     }
+  },
+  {
+    "tur": "haber",
+    "tarih": "2026-12-04",
+    "gorsel": "/assets/haber/4 aralık pozkap.jpeg",
+    "tr": {
+      "baslik": "Proje Kapsamında Eğitim Toplantısı Gerçekleştirildi!",
+      "metin": "Proje ekibi, 4 Aralık 2026 tarihinde bir araya geldi. Toplantı kapsamında proje ekibine, proje yürütücüsü Prof. Dr. İbrahim Demirci ve Doç. Dr. Osman Hatun tarafından projenin kuramsal ve kavramsal çerçevesi hakkında bilgi verildi.\n\nNitel araştırma sürecinde görüşmeleri gerçekleştirecek ekiple yarı yapılandırılmış görüşmelere ilişkin bilgi ve deneyimler paylaşıldı. Nitel veri analizini gerçekleştirecek ekibe ise kodlama süreci hakkında bilgi verilerek kodlama sürecinin nasıl yürütüleceğine karar verildi."
+    },
+    "en": {
+      "baslik": "Training Meeting Held Within the Scope of the Project!",
+      "metin": "The project team came together on December 4, 2026. During the meeting, the project team was briefed on the theoretical and conceptual framework of the project by the project coordinator, Prof. Dr. İbrahim Demirci, and Assoc. Prof. Dr. Osman Hatun.\n\nInformation and experiences regarding semi-structured interviews were shared with the team responsible for conducting interviews as part of the qualitative research process. The team responsible for qualitative data analysis was briefed on the coding process, and the procedures for conducting the coding process were agreed upon."
+    }
   }
 ]
